@@ -6,13 +6,16 @@ using System.Security.Cryptography;
 using System.Security.Cryptography.X509Certificates;
 using SysadminsLV.Asn1Parser;
 using SysadminsLV.Asn1Parser.Universal;
+using SysadminsLV.PKI.Cryptography;
+using SysadminsLV.PKI.Cryptography.X509Certificates;
 using SysadminsLV.PKI.Utils;
 
-namespace SysadminsLV.PKI.Cryptography.X509Certificates;
+namespace SysadminsLV.PKI.Win.Cryptography.X509Certificates;
 
 /// <summary>
 /// Represents X.509 certificate revocation list (CRL) generator class.
 /// </summary>
+[Obsolete("Use 'SysadminsLV.PKI.Cryptography.X509Certificates.X509CrlBuilder' instead.")]
 public class X509CrlBuilder {
     readonly List<X509Extension> _extensions = new();
 
